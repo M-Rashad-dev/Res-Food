@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var WA_NUMBER = '966595849401';
+  var WA_NUMBER = '966592560537';
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.documentElement.classList.add('js');
 
